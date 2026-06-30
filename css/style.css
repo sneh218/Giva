@@ -1,0 +1,795 @@
+/* =========================
+   EXACT GIVA HEADER CSS
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Jost',sans-serif;
+    overflow-x:hidden;
+    background:#fff;
+}
+
+/* =========================
+   HEADER WRAPPER
+========================= */
+
+.header-wrapper{
+
+    width:100%;
+
+    background:#fff;
+}
+
+/* =========================
+   OFFER BAR
+========================= */
+
+.offer-bar{
+
+    width:100%;
+
+    height:28px;
+
+    background:#f3d5dd;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+.offer-bar p{
+
+    font-size:13px;
+
+    font-weight:500;
+
+    color:#111;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.header{
+
+    width:100%;
+
+    height:82px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 72px;
+
+    background:#fff;
+}
+
+/* =========================
+   HEADER LEFT
+========================= */
+
+.header-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.giva-logo{
+
+    width:88px;
+
+    display:block;
+}
+
+
+/* =========================
+   DELIVERY BOX
+========================= */
+
+.delivery-box{
+
+    width:160px;
+
+    height:41px;
+
+    border:1px solid #efc9d3;
+
+    border-radius:5px;
+
+    background:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 10px;
+
+    gap:6px;
+
+    box-sizing:border-box;
+}
+
+/* =========================
+   LOCATION ICON
+========================= */
+
+.location-icon{
+
+    font-size:15px;
+
+    color:#efa7b7;
+
+    margin-top:-1px;
+
+    flex-shrink:0;
+}
+
+/* =========================
+   DELIVERY CONTENT
+========================= */
+
+.delivery-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    line-height:1;
+
+    margin-top:1px;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.delivery-title{
+
+    font-size:11px;
+
+    font-weight:600;
+
+    color:#111;
+
+    font-family:'Jost',sans-serif;
+
+    line-height:1;
+}
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.delivery-subtitle{
+
+    font-size:8px;
+
+    color:#777;
+
+    margin-top:3px;
+
+    font-family:'Jost',sans-serif;
+
+    line-height:1;
+}
+
+/* =========================
+   DOWN ICON
+========================= */
+
+.down-icon{
+
+    margin-left:auto;
+
+    font-size:13px;
+
+    color:#666;
+
+    margin-top:1px;
+
+    flex-shrink:0;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box{
+
+    width:680px;
+
+    height:42px;
+
+    border:1px solid #1f1f1f;
+
+    border-radius:2px;
+
+    background:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 14px 0 18px;
+
+    box-sizing:border-box;
+}
+
+
+.search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    font-family:'Jost',sans-serif;
+
+    color:#111;
+
+    padding-top:1px;
+}
+
+.search-box input::placeholder{
+
+    color:#555;
+
+    font-weight:400;
+}
+
+.search-btn{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:0;
+}
+
+.search-btn i{
+
+    font-size:20px;
+
+    color:#444;
+
+    margin-top:1px;
+}
+
+
+/* =========================
+   HEADER ICONS
+========================= */
+
+.header-icons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:34px;
+}
+
+.icon-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.icon-box img{
+
+    width:24px;
+
+    height:24px;
+
+    object-fit:contain;
+}
+
+.icon-box span{
+
+    font-size:10px;
+
+    margin-top:2px;
+
+    font-weight:500;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+
+    width:100%;
+
+    height:34px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:34px;
+
+    background:#fff;
+
+    margin-top:-2px;
+}
+
+.navbar a{
+
+    text-decoration:none;
+
+    color:#111;
+
+    font-size:15px;
+
+    font-weight:400;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:4px;
+
+    font-family:'Jost',sans-serif;
+
+    letter-spacing:.1px;
+
+    transition:.2s ease;
+
+    position:relative;
+}
+
+
+.navbar a:hover{
+
+    color:#8d103f;
+}
+
+.navbar a i{
+
+    font-size:15px;
+
+    margin-top:1px;
+}
+
+
+/* =========================
+   CATEGORY SECTION
+========================= */
+
+.category-section{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    padding:8px 0 12px;
+
+    background:#fff;
+}
+
+/* =========================
+   CATEGORY BOX
+========================= */
+
+.category-box{
+
+    width:760px;
+
+    height:38px;
+
+    border:1px solid #cf9d41;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    display:flex;
+
+    background:#fff;
+}
+
+/* =========================
+   CATEGORY BUTTON
+========================= */
+
+.category-btn{
+
+    flex:1;
+
+    border:none;
+
+    background:#fff;
+
+    font-size:15px;
+
+    font-weight:500;
+
+    font-family:'Jost',sans-serif;
+}
+
+.category-btn.active{
+
+    background:linear-gradient(
+        90deg,
+        #cb6d94 0%,
+        #9c0054 100%
+    );
+
+    color:#fff;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+
+    width:100%;
+
+    height:500px;
+
+    background-image:url("../images/hero-banner.jpg");
+
+    background-position:center top;
+
+    background-size:cover;
+
+    background-repeat:no-repeat;
+
+    margin-top:-1px;
+}
+
+/* =========================
+   PRODUCTS
+========================= */
+
+.products{
+
+    width:100%;
+
+    padding:42px 5% 60px;
+
+    background:#fff;
+}
+
+.products h2{
+
+    text-align:center;
+
+    font-size:32px;
+
+    margin-bottom:40px;
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:24px;
+}
+
+.product-card{
+
+    background:#fff;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    box-shadow:0 2px 12px rgba(0,0,0,.06);
+
+    transition:.3s;
+}
+
+.product-card:hover{
+
+    transform:translateY(-6px);
+}
+
+.product-card img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+}
+
+.product-card h3{
+
+    padding:18px 16px 6px;
+
+    font-size:18px;
+
+    font-weight:500;
+}
+
+.product-card p{
+
+    padding:0 16px 16px;
+
+    color:var(--primary);
+
+    font-size:18px;
+
+    font-weight:600;
+}
+
+.product-card button{
+
+    margin:0 16px 20px;
+
+    padding:10px 18px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:6px;
+
+    font-size:14px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .search-box{
+
+        width:500px;
+    }
+
+    .navbar{
+
+        gap:18px;
+    }
+}
+
+@media(max-width:992px){
+
+    .header{
+
+        flex-direction:column;
+
+        height:auto;
+
+        gap:14px;
+
+        padding:16px;
+    }
+
+    .header-left{
+
+        width:100%;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .search-box{
+
+        width:100%;
+    }
+
+    .navbar{
+
+        flex-wrap:wrap;
+
+        gap:14px;
+
+        padding:12px;
+    }
+
+    .product-grid{
+
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:576px){
+
+    .offer-bar p{
+
+        font-size:12px;
+    }
+
+    .giva-logo{
+
+        width:72px;
+    }
+
+    .delivery-box{
+
+        width:100%;
+    }
+
+    .header-icons{
+
+        gap:24px;
+    }
+
+    .navbar{
+
+        justify-content:flex-start;
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+        padding:12px 16px;
+    }
+
+    .navbar::-webkit-scrollbar{
+
+        display:none;
+    }
+
+    .category-box{
+
+        width:95%;
+    }
+
+    .category-btn{
+
+        font-size:13px;
+    }
+
+    .hero-section{
+
+        min-height:240px;
+    }
+
+    .product-grid{
+
+        grid-template-columns:1fr;
+    }
+}
+
+
+.header,
+.navbar,
+.category-section{
+
+    background:#fff;
+}
+
+.navbar a{
+
+    letter-spacing:.1px;
+}
+
+.icon-box span{
+
+    letter-spacing:.2px;
+}
+
+.category-btn{
+
+    letter-spacing:.2px;
+}
+
+.search-box input{
+
+    font-weight:400;
+}
+
+
+.header-left{
+
+    transform:translateY(-1px);
+}
+
+.header-icons{
+
+    transform:translateY(-2px);
+}
+
+
+/* ACTIVE NAV LINK */
+
+.active-nav{
+
+    color:#d26b8f !important;
+}
+
+/* ACTIVE UNDERLINE */
+
+.active-nav::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-4px;
+
+    width:100%;
+
+    height:1px;
+
+    background:#d26b8f;
+}
+
+/* HOVER EFFECT */
+
+.navbar a:hover{
+
+    color:#d26b8f;
+}
+
+/* HOVER UNDERLINE */
+
+.navbar a:hover::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-4px;
+
+    width:100%;
+
+    height:1px;
+
+    background:#d26b8f;
+}
+
+
+
+
+
+
